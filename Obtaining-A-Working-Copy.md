@@ -10,16 +10,23 @@ You can get the source by typing the following command under console:
 
 `git clone https://github.com/PathwayCommons/sbgnviz-js.git`
 
+If you wish you can checkout editor branch by typing the following commands under console:
+
+`cd sbgnviz-js`
+
+`git checkout editor`
+
+If you checkout editor branch you need to run `npm install` command to get the libraries from npm.
+
 You will need [Git](http://git-scm.com/) to be installed in order to checkout the code.
+
 
 ## Deploying The Application ##
 
-SBGNViz.js is written in Java Script, so it does not require compiling. Once you checkout the source code, you can deploy the application by directly copying the source files into your server's application directory.
+After getting the source code you can deploy the code by typing the following commands under console:
 
-If you do not have a server installed, you can try installing [Apache](http://httpd.apache.org/) or [Tomcat](http://tomcat.apache.org/).
+`docker run --name sbgnviz -p 8080:8080 -v FULL_PATH/sbgnviz-js:/sbgnviz-js -w /sbgnviz-js -t cannin/nodejs-http-server`
 
 ## Running The Application ##
 
-Once deployed, you can access the application through your server. Assuming that the application is deployed under a directory named *sbgnviz*, a local deployment on a tomcat server can be accessed via a link similar to this:
-
-http://localhost:8080/sbgnviz/
+Once deployed, you can access the application through your server on `http://localhost:8080/sample-app/`
