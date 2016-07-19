@@ -10,16 +10,15 @@ You can get the source by typing the following command under console:
 
 `git clone https://github.com/PathwayCommons/sbgnviz-js.git`
 
-If you wish you can checkout editor branch by typing the following commands under console:
+You will need [Git](http://git-scm.com/) to be installed in order to checkout the code.
+
+## Installing Libraries From npm ##
+
+You can install the required libraries from npm by typing the following command under console:
 
 `cd sbgnviz-js`
 
-`git checkout editor`
-
-If you checkout editor branch you need to run `npm install` command to get the libraries from npm.
-
-You will need [Git](http://git-scm.com/) to be installed in order to checkout the code.
-
+`npm install`
 
 ## Deploying The Application ##
 
