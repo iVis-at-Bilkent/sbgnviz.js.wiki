@@ -24,6 +24,8 @@ You can install the required libraries from npm by typing the following command 
 
 After getting the source code you can deploy the code by typing the following commands under console:
 
+`docker pull cannin/nodejs-http-server`
+
 `docker run --name sbgnviz -p 8080:8080 -v FULL_PATH/sbgnviz-js:/sbgnviz-js -w /sbgnviz-js -t cannin/nodejs-http-server`
 
 ## Running The Application ##
