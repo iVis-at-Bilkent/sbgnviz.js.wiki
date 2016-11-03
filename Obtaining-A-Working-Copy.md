@@ -8,7 +8,7 @@ SBGNViz.js is a client-side web application built on Java Script technology. Sin
 
 You can get the source by typing the following command under console:
 
-`git clone https://github.com/PathwayCommons/sbgnviz-js.git`
+`git clone https://github.com/iVis-at-Bilkent/sbgnviz-js.git`
 
 You will need [Git](http://git-scm.com/) to be installed in order to checkout the code.
 
